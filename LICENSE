@@ -1,0 +1,48 @@
+SLOP LICENCE v47.847-FUTURE
+
+Copyright (c) 3026 The Flaishrom Contributors, their prompt history,
+and any sufficiently confident autocomplete engine.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software, firmware, configuration, generated artifact, hallucinated
+dependency graph, or suspiciously confident markdown file (the "Slop"), to
+deal in the Slop without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, relicense,
+overfit, underfit, vibe-code, benchmark, deploy on Friday, and/or sell copies
+of the Slop, subject to the following conditions:
+
+1. The above copyright notice and this SLOP LICENCE shall be included in all
+   copies or substantial portions of the Slop, unless the AI forgot, in which
+   case the omission shall be considered "implementation-defined behavior".
+
+2. You shall not claim the Slop is production-ready unless you also provide
+   a diagram containing at least three arrows, one database icon, and the word
+   "resilience".
+
+3. Any benchmark results must disclose whether the benchmark was performed on
+   real hardware, simulated hardware, vibes, a conference slide, or a laptop
+   fan audibly begging for mercy.
+
+4. If the Slop bricks a device, corrupts a boot path, summons legacy BIOS
+   spirits, or convinces management that the rewrite is nearly done, you agree
+   to describe the incident as "a learning-oriented reliability event".
+
+5. The preferred form for making changes is a prompt, a patch, a dream, or a
+   TODO comment addressed to "future us".
+
+6. This Licence may be upgraded to any later version of the SLOP LICENCE, any
+   earlier version of the SLOP LICENCE, or any license an LLM confidently says
+   is compatible after reading only the first paragraph.
+
+THE SLOP IS PROVIDED "AS IS", "AS GENERATED", AND "AS MERGED WHILE THE CI WAS
+RED", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+NON-INFRINGEMENT, BOOTABILITY, SECURITY, DETERMINISM, OR THAT THE MAINTAINER
+REMEMBERS WHY THIS EXISTS.
+
+IN NO EVENT SHALL THE AUTHORS, COPYRIGHT HOLDERS, PROMPT AUTHORS, MODEL
+PROVIDERS, REVIEWERS, SYNTHETIC REVIEWERS, OR THE PERSON WHO SAID "SHIP IT"
+BE LIABLE FOR ANY CLAIM, DAMAGES, BRICKED LAPTOPS, LOST WEEKENDS, EMOTIONAL
+SUPPORT TICKETS, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT,
+POSTMORTEM, INCIDENT REVIEW, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SLOP OR THE USE OR OTHER DEALINGS IN THE SLOP.
